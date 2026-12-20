@@ -1,0 +1,7 @@
+.DS_Store
+node_modules/
+.env
+*.csv
+sample-data/
+# chore data lives in the private data repo, never here
+data*.json
